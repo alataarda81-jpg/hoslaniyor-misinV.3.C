@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benden hoşlanıyor musun?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #7fffd4, #90ee90);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      text-align: center;
+    }
+    h1 {
+      color: #ff4d6d;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .btn {
+      padding: 15px 40px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.2em;
+      cursor: pointer;
+      color: white;
+    }
+    .yes {
+      background-color: #1e90ff;
+    }
+    .no {
+      background-color: #ff9999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Benden hoşlanıyor musun? ❤</h1>
+    <div class="buttons">
+      <button class="btn yes" onclick="alert('😍 Ben de senden hoşlanıyorum!')">Evet</button>
+      <button class="btn no" onclick="alert('😢 Off be...')">Hayır</button>
+    </div>
+  </div>
+</body>
+</html>
